@@ -1,0 +1,58 @@
+@import url("https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&display=swap");
+.text {
+  font-family: "Pixelify Sans", sans-serif;
+}
+
+html {
+  min-height: 100vh;
+  background: linear-gradient(to bottom, #4e668a, #98d7e9);
+}
+
+body {
+  font-family: "Pixelify Sans", sans-serif;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  background: transparent;
+  color: white;
+}
+
+* {
+  font-family: inherit;
+}
+
+section {
+  text-align: center;
+}
+
+section h1 {
+  margin: 0;
+}
+
+section h3 {
+  margin: 5px 0;
+}
+
+nav {
+  padding: 1rem;
+}
+a {
+  padding: 0 1rem;
+}
+
+section a:link {
+  color: #89CFF0;
+}
+
+section a:visited {
+  color: #DFEED4;
+}
+
+section a:hover {
+  color: white;
+}
